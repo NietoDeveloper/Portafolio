@@ -20,11 +20,8 @@
 <br /><br />
 
 <!-- COMMITTERS BADGES -->
-[![#1 Colombia](https://user-badge.committers.top/colombia/NietoDeveloper.svg)](https://committers.top/colombia#NietoDeveloper)
 &nbsp;
-[![Public #1](https://user-badge.committers.top/colombia_public/NietoDeveloper.svg)](https://committers.top/colombia#NietoDeveloper)
 &nbsp;
-[![Private #1](https://user-badge.committers.top/colombia_private/NietoDeveloper.svg)](https://committers.top/colombia#NietoDeveloper)
 
 <br />
 
